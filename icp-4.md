@@ -25,17 +25,25 @@ In this query we display the top 10 distributors ids for selling the petrol and 
 In this query we display the 10 distributor ids who sold the petrol in lease amount. The commands and output is:
 
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/1.3.JPG)
-### Query 4:
-In this query we display the distributors which have the difference of petrol sold in volume in and out and the difference should be greater than 500. The command and the output is:
+
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/1.4.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/1.5.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/1.6.JPG)
+### Query 4:
+In this query we display the distributors which have the difference of petrol sold in volume in and out and the difference should be greater than 500. The command and the output is:
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/1.7.JPG)
+## 2)Perform Queries for Use Case based on Olympics Data. See the Slides for details.
+ 
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/2.1.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/2.3.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/2.4.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/2.5.JPG)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/2.6.JPG)
+## 3)Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.
+
+### List all movies with genre of movie is “Action” and “Drama”
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/3.1.JPG)
+### List movie ids of all movies with rating equal to 5.
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/3.1.JPG)
+### Find top 11 average rated "Action" movies with descending order of rating.
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp4/Documentation/3.1.JPG)
