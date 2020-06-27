@@ -6,10 +6,14 @@ We have given two datasets books.csv and films.csv. Using the two datasets we ne
 ## Tools Used
 Solris highly reliable, scalable and fault tolerant, providing distributed indexing, replication and load-balanced querying, automated failover and recovery, centralized configuration and more. Solr powers the search and navigation features of many of the world's largest internet sites.
 
-## 
+## Terminal
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp6/documentation/1.JPG)
 
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp6/documentation/2.JPG)
+
+
+## Schema.xml File: 
+
 
 ## Queries on Film Dataset:
 
