@@ -13,6 +13,7 @@ Solris highly reliable, scalable and fault tolerant, providing distributed index
 
 
 ## Schema.xml File: 
+![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp6/documentation/Capture.PNG)
 
 
 ## Queries on Film Dataset:
