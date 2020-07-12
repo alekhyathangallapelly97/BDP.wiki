@@ -44,4 +44,4 @@ The secondary sorting is performed in the above code and it is the technique whe
 
 ### output:
 
-https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%201/documentation/output2.JPG
+![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%201/documentation/output2.JPG)
