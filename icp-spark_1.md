@@ -19,11 +19,14 @@ The following libraries have been added to the build.sbt file.
 
 ## Word Count Program
 In the above code it depicts that first, we give few words to the input file and then word wise count is made based upon the regular expression which is given in the above code. Then we generate the output for the input. Map and flatmap that is foreach and take() transformations are used in this. So when we run the code we get the following output which will be shown below showing the input file also.
-code snippet:
+### code snippet:
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%201/documentation/code1.JPG)
-Input 1:
+
+
+### Input 1:
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%201/documentation/input1.JPG)
-output 1:
+
+### output 1:
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%201/documentation/output1.JPG)
 
 
