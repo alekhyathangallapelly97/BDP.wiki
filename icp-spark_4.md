@@ -32,7 +32,7 @@ In the above code first we create the streaming context with 2 threads and batch
 
 Output:
 
-### Bonus
+### 3.Bonus
 
 Spark Streaming for Character Frequency using TCP Socket:
 
