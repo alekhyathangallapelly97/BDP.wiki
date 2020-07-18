@@ -25,6 +25,9 @@ In this code above it shows the log file generation in data streaming. In file c
 Output:
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%204/documentation/5.PNG)
 
+
+![](https://github.com/alekhyathangallapelly97/BDP/blob/master/icp_spark%204/documentation/10.PNG)
+
 ### 2. TCP Socket:
 
 code snippet:
