@@ -28,8 +28,8 @@ We connect to a socket where the Twitter messages are streamed in. I would like 
 
 In order to count hashtags, we'll tokenize every Twitter message in order to get the hashtags. All the words that do not start with a hashtag are marked as nonTag. Then we add these tags to the dataframe. Finally we perform the following transformations to get the hashtags using window
 
-We filter out all rows that are nonTag words.
-We group by window and count the hashtags within the window interval. We use a window size of 50 secs and sliding interval of 30 seconds so that we will see the trends at 50 second interval.
+* We filter out all rows that are nonTag words.
+* We group by window and count the hashtags within the window interval. We use a window size of 50 secs and sliding interval of 30 seconds so that we will see the trends at 50 second interval.
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/PROJECT2/Documentation/10.jpeg)
 ![](https://github.com/alekhyathangallapelly97/BDP/blob/master/PROJECT2/Documentation/1.jpeg)
 
